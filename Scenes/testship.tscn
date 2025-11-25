@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://cm5hm7yrmoq0h"]
+
+[ext_resource type="Script" uid="uid://cebkd7kcw8dac" path="res://Scripts/testship.gd" id="1_w7qhj"]
+[ext_resource type="Texture2D" uid="uid://dn7j1ygg7qdxv" path="res://icon.svg" id="2_houxu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w7qhj"]
+size = Vector2(128, 128)
+
+[node name="ShipParent" type="RigidBody2D"]
+scale = Vector2(0.05, 0.05)
+mass = 100.0
+gravity_scale = 0.0
+script = ExtResource("1_w7qhj")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_houxu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_w7qhj")
